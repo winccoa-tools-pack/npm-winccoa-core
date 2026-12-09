@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.11] - 2026-12-09
+
+### Changed
+
+- deps-dev(deps-dev): bump globals from 17.14.0 to 17.15.0 (#213)
+- deps-dev(deps-dev): bump the dev-tools group with 2 updates (#212)
+- deps-dev(deps-dev): bump minimatch from 11.0.9 to 11.0.10 (#211)
+- deps-dev(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (#210)
+- align .github files and scripts with the template (#209)
+- keep approvals on develop when a PR branch is updated (#208)
+
 ## [2.0.9] - 2026-11-26
 
 ### Fixed
