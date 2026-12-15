@@ -16,6 +16,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - align .github files and scripts with the template (#209)
 - keep approvals on develop when a PR branch is updated (#208)
 
+## [2.0.10] - 2026-12-02
+
+### Changed
+
+- deps-dev(deps-dev): bump @types/node (#205)
+- deps-dev(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0 (#206)
+
 ## [2.0.9] - 2026-11-26
 
 ### Fixed
